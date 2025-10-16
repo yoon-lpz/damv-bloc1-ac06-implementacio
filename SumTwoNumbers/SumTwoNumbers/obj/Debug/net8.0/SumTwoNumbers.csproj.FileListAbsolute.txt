@@ -1,0 +1,14 @@
+C:\Users\isard\Desktop\bloc1_AC05\bloc1-ac05-intro-i-config-yoon-lpz\SumTwoNumbers\SumTwoNumbers\bin\Debug\net8.0\SumTwoNumbers.exe
+C:\Users\isard\Desktop\bloc1_AC05\bloc1-ac05-intro-i-config-yoon-lpz\SumTwoNumbers\SumTwoNumbers\bin\Debug\net8.0\SumTwoNumbers.deps.json
+C:\Users\isard\Desktop\bloc1_AC05\bloc1-ac05-intro-i-config-yoon-lpz\SumTwoNumbers\SumTwoNumbers\bin\Debug\net8.0\SumTwoNumbers.runtimeconfig.json
+C:\Users\isard\Desktop\bloc1_AC05\bloc1-ac05-intro-i-config-yoon-lpz\SumTwoNumbers\SumTwoNumbers\bin\Debug\net8.0\SumTwoNumbers.dll
+C:\Users\isard\Desktop\bloc1_AC05\bloc1-ac05-intro-i-config-yoon-lpz\SumTwoNumbers\SumTwoNumbers\bin\Debug\net8.0\SumTwoNumbers.pdb
+C:\Users\isard\Desktop\bloc1_AC05\bloc1-ac05-intro-i-config-yoon-lpz\SumTwoNumbers\SumTwoNumbers\obj\Debug\net8.0\SumTwoNumbers.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\isard\Desktop\bloc1_AC05\bloc1-ac05-intro-i-config-yoon-lpz\SumTwoNumbers\SumTwoNumbers\obj\Debug\net8.0\SumTwoNumbers.AssemblyInfoInputs.cache
+C:\Users\isard\Desktop\bloc1_AC05\bloc1-ac05-intro-i-config-yoon-lpz\SumTwoNumbers\SumTwoNumbers\obj\Debug\net8.0\SumTwoNumbers.AssemblyInfo.cs
+C:\Users\isard\Desktop\bloc1_AC05\bloc1-ac05-intro-i-config-yoon-lpz\SumTwoNumbers\SumTwoNumbers\obj\Debug\net8.0\SumTwoNumbers.csproj.CoreCompileInputs.cache
+C:\Users\isard\Desktop\bloc1_AC05\bloc1-ac05-intro-i-config-yoon-lpz\SumTwoNumbers\SumTwoNumbers\obj\Debug\net8.0\SumTwoNumbers.dll
+C:\Users\isard\Desktop\bloc1_AC05\bloc1-ac05-intro-i-config-yoon-lpz\SumTwoNumbers\SumTwoNumbers\obj\Debug\net8.0\refint\SumTwoNumbers.dll
+C:\Users\isard\Desktop\bloc1_AC05\bloc1-ac05-intro-i-config-yoon-lpz\SumTwoNumbers\SumTwoNumbers\obj\Debug\net8.0\SumTwoNumbers.pdb
+C:\Users\isard\Desktop\bloc1_AC05\bloc1-ac05-intro-i-config-yoon-lpz\SumTwoNumbers\SumTwoNumbers\obj\Debug\net8.0\SumTwoNumbers.genruntimeconfig.cache
+C:\Users\isard\Desktop\bloc1_AC05\bloc1-ac05-intro-i-config-yoon-lpz\SumTwoNumbers\SumTwoNumbers\obj\Debug\net8.0\ref\SumTwoNumbers.dll
